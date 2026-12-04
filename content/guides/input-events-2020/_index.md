@@ -41,7 +41,7 @@ From the **Tools** menu, select **Behaviors**. Then do the following:
 > [!IMPORTANT]
 > These steps must be followed exactly, including steps 3 and 4. If any of the steps are skipped the code for the events will not be visible.
 
-The InputEvents tab will look like this after minimizing data on load, reloading the user container, and selecting the XML file for the Cessna 172 interior:
+The InputEvents tab will look like this after unchecking minimizing data on load, reloading the user container, and selecting the XML file for the Cessna 172 interior:
 
 {{< screenshot image="input-events-after-reload.png" title="Screenshot of the behavior dialog after reloading the user container." >}}
 
