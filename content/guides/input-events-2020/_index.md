@@ -26,7 +26,7 @@ After enabling developer mode it is important to restart the simulator to ensure
 
 ### Spawn the plane
 
-Use **World map** to spawn the Cessna 172 Skyhawk (G100) at an airport.
+Use **World map** to spawn the Cessna 172 Skyhawk (G1000) at an airport.
 
 ### Open the behaviors window and disable minimizing data on load
 
