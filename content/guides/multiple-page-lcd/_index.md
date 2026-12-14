@@ -78,7 +78,7 @@ This will ensure the **COM1 display** output configuration is only active when t
 
 ### Create an output configuration to display COM2 frequencies
 
-Create a new output configuration named **COM2 display**. On the **Modify** tab, click the **Add reference** button to add references to the **COM2 active** and **COM2 standby** configurations created in the prior step.
+Create a new output configuration named **COM2 display**. On the **Modify** tab, click the **Add reference** button to add references to the **COM2 active** and **COM2 standby** configurations created earlier.
 
 {{< screenshot image="com2-config-references.png" title="Screenshot of the output configuration dialog with the Modify tab selected and references added to COM2 active and COM2 standby." >}}
 

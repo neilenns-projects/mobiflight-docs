@@ -42,6 +42,7 @@ reviews:
           - "WINWING" should be "WinCtrl" instead.
           - "file" shouldn't be used to refer to MobiFlight configuration files. Instead, use "profile" or "project".
           - "precondition" should be used instead of "pre-condition"
+          - `K:` in RPN code is a key event, not a variable: call it a "key event", not a "Kvar".
     - path: "**/*.svg"
       instructions: |
         Review all SVG files and ensure that:

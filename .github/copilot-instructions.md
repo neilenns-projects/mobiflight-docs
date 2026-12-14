@@ -25,6 +25,7 @@ This is a documentation website for MobiFlight, written in [Hugo](https://gohugo
 - "Arduino Pro Micro" and "SparkFun Pro Micro" should always be called "Pro Micro".
 - "Arduino Mega 2560 Pro Mini" should always be called "Mega 2560 Pro Mini".
 - "WINWING" should be written as "WinCtrl".
+- `K:` in RPN code is a key event, not a variable: call it a "key event", not a "Kvar".
 - All files under the `boards/` and `devices/` folders must have an `ogimage` specified in the front matter.
 
 ## Screenshots

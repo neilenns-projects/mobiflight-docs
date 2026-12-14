@@ -5,7 +5,7 @@ images: [card-images/guides/workshop-advanced.png]
 weight: 30
 ---
 
-The advanced workshop builds a panel that includes push buttons, an LCD, and a dual encoder, to scroll through COM1 and COM2 active and standby frequencies, and to change the MHz and KHz components of the standby frequencies.
+The advanced workshop builds a panel that includes push buttons, an LCD, and a dual encoder, to scroll through COM1 and COM2 active and standby frequencies, and to change the MHz and kHz components of the standby frequencies.
 
 ## Required components
 
@@ -57,7 +57,7 @@ Use the [installing configuration guide](/guides/workshops/installing-configurat
 
 Insert the micro-switches into the lid and attach the PCB from behind with M3 screws. Plug in the JST XH 3-pin cable, and pass it through the back of the case.
 
-The micro-switches are connected using JST XH 3-pin cables. Connect the top switch to `SWITCH 1 (ON-ON)` on the breakout board.
+The micro-switches are connected using a JST XH 3-pin cable. Connect the top switch to `SWITCH 1 (ON-ON)` on the breakout board.
 
 {{< screenshot image="micro-switch-connection.png" title="Photo of a prototype board with the connection for the micro-switches highlighted." >}}
 
@@ -77,7 +77,7 @@ The LCD is connected using a JST XH 4-pin cable. Connect the display to `LCD 1` 
 
 Assemble the encoder into the case using M3 screws to attach the PCB to the back of the lid. Pass the cable through the hole in the back of the case, then close the lid. Bending the cable 90 degrees, close to the PCB, helps make everything fit.
 
-The encoder is connected using two JST XH 4-pin cables. Connect the encoder PCB `INNER SHAFT` connector to `ENCODER 1`, and the `OUTER SHAFT` connector to `ENCODER 2`, on the breakout board.
+The encoder is connected using two JST XH 4-pin cables. Connect the encoder PCB `OUTER SHAFT` connector to `ENCODER 1`, and the `INNER SHAFT` connector to `ENCODER 2`, on the breakout board.
 
 {{< screenshot image="dual-encoder-connections.png" title="Photo of a prototype board with the dual encoder connections highlighted." >}}
 
