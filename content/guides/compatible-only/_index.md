@@ -37,7 +37,7 @@ The Arduino [Nano](/boards/recommended/arduino-nano/), [Mega 2560](/boards/suppo
 
 ### Collect logs for additional support
 
-If the previous steps do not resolve the flashing error, start a thread in the [#MobiFlight](https://discord.com/channels/608690978081210392/1028767888242376794) support channel in [Discord](https://discord.gg/yUaBqMbz). Include the following information:
+If the previous steps do not resolve the flashing error, start a thread in the [#MobiFlight](https://discord.com/channels/608690978081210392/1028767888242376794) support channel in [Discord](https://mobiflight.com/discord). Include the following information:
 
 - The type of board being flashed.
 - A photo of the specific board, with the chips near the USB connector clearly visible.

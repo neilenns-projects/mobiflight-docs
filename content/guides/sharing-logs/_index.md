@@ -3,7 +3,7 @@ title: Sharing logs
 description: How to share logs from MobiFlight when requesting support.
 ---
 
-MobiFlight logs make it easier for people to answer support questions in [Discord](https://discord.gg/yUaBqMbz). The following steps show how to enable and share logs from MobiFlight.
+MobiFlight logs make it easier for people to answer support questions in [Discord](https://mobiflight.com/discord). The following steps show how to enable and share logs from MobiFlight.
 
 > [!IMPORTANT]
 > Always share the complete log file using these steps when requested. Sharing partial logs, or screenshots of logs,
