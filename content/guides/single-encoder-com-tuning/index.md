@@ -4,7 +4,7 @@ description: Step-by-step guide to using a single encoder with integrated button
 images: [card-images/devices/encoder-single.png]
 ---
 
-Single rotary encoders with an integrated button are widely available and inexpensive, which makes them a popular option when building radio panels. Since radio frequencies consist of two parts, MHz and KHz, many people use the encoder push button to toggle whether the encoder controls the MHz or KHZ portion of the frequency.
+Single rotary encoders with an integrated button are widely available and inexpensive, which makes them a popular option when building radio panels. Since radio frequencies consist of two parts, MHz and kHz, many people use the encoder push button to toggle whether the encoder controls the MHz or kHz portion of the frequency.
 
 The following steps show how to configure this in MobiFlight, using a MobiFlight variable and [preconditions](/features/preconditions/) to control which portion of the COM1 standby frequency gets adjusted by the encoder in a Cessna 172.
 
@@ -15,7 +15,7 @@ The following steps show how to configure this in MobiFlight, using a MobiFlight
 
 ### Create an input configuration for the button
 
-Name the configuration **COM1 KHz mode** and assign the **Device** to the encoder button. Set the **On Press** action to **MobiFlight - Variable** and the **Name** to **COM1 KHz mode**.
+Name the configuration **COM1 kHz mode** and assign the **Device** to the encoder button. Set the **On Press** action to **MobiFlight - Variable** and the **Name** to **COM1 kHz mode**.
 
 In the **Value** field, enter `($+1)%2`. This will cause the value of the variable to alternate between `0` and `1` on each button press.
 
@@ -35,36 +35,36 @@ Set the **On Left** action to **Microsoft Flight Simulator** and the preset to *
 
 In the **Precondition** section for the **COM1 standby - MHz** config, create a **Variable** precondition.
 
-Select the **COM1 KHz mode** variable created in step 1 in the **Choose variable** dropdown. Enter `0` in the **Value** field.
+Select the **COM1 kHz mode** variable created in step 1 in the **Choose variable** dropdown. Enter `0` in the **Value** field.
 
-This will ensure the input configuration only runs when the **COM1 KHz mode** variable is set to `0`.
+This will ensure the input configuration only runs when the **COM1 kHz mode** variable is set to `0`.
 
-{{< screenshot image="mhz-precondition.png" title="Screenshot of the precondition tab with the COM1 KHz mode variable selected and the precondition set to = 0." >}}
+{{< screenshot image="mhz-precondition.png" title="Screenshot of the precondition tab with the COM1 kHz mode variable selected and the precondition set to = 0." >}}
 
-### Create a KHz input configuration for the encoder
+### Create a kHz input configuration for the encoder
 
-Name the configuration **COM1 standby - KHz** and assign the **Device** to the encoder knob.
+Name the configuration **COM1 standby - kHz** and assign the **Device** to the encoder knob.
 
 Set the **On Left** action to **Microsoft Flight Simulator** and the preset to **COM_RADIO_FRACT_DEC**. Assign the **On Right** action to **COM_RADIO_FRACT_INC**.
 
 {{< screenshot image="khz-sim-variable.png" title="Screenshot of an input configuration, mapped to the encoder, configured as a Microsoft Flight Simulator action type and the On Left event assigned to the COM_RADIO_FRACT_DEC preset." >}}
 
-### Add a precondition to the KHz input configuration
+### Add a precondition to the kHz input configuration
 
-In the **Precondition** section for the **COM1 standby - KHz** config, create a **Variable** precondition.
+In the **Precondition** section for the **COM1 standby - kHz** config, create a **Variable** precondition.
 
-Select the **COM1 KHz mode** variable created in step 1 in the **Choose variable** dropdown. Enter `1` in the **Value** field.
+Select the **COM1 kHz mode** variable created in step 1 in the **Choose variable** dropdown. Enter `1` in the **Value** field.
 
-This will ensure the input configuration only runs when the **COM1 KHz mode** variable is set to `1`.
+This will ensure the input configuration only runs when the **COM1 kHz mode** variable is set to `1`.
 
-{{< screenshot image="khz-precondition.png" title="Screenshot of the precondition tab with the COM1 KHz mode variable selected and the precondition set to = 1." >}}
+{{< screenshot image="khz-precondition.png" title="Screenshot of the precondition tab with the COM1 kHz mode variable selected and the precondition set to = 1." >}}
 
 ### Try it out
 
-Spawn an airplane in Microsoft Flight Simulator. Make sure the MobiFlight **Run** button is clicked in the toolbar, then try adjusting the COM1 standby frequency with the encoder. By default, MHz should change, and pressing the encoder button should toggle to adjust KHz. Pressing the encoder button again will return to adjusting MHz.
+Spawn an airplane in Microsoft Flight Simulator. Make sure the MobiFlight **Run** button is clicked in the toolbar, then try adjusting the COM1 standby frequency with the encoder. By default, MHz should change, and pressing the encoder button should toggle to adjust kHz. Pressing the encoder button again will return to adjusting MHz.
 
-MobiFlight will indicate which input configuration is disabled by the precondition by showing a purple exclamation point in the **Status** column. In the following screenshot, MHz adjustment is active and KHz adjustment is disabled.
+MobiFlight will indicate which input configuration is disabled by the precondition by showing a purple exclamation point in the **Status** column. In the following screenshot, MHz adjustment is active and kHz adjustment is disabled.
 
-{{< screenshot image="khz-disabled.png" title="Screenshot of the main MobiFlight window input tab with a purple exclamation mark in the Status column of the COM1 standby - KHz row." >}}
+{{< screenshot image="khz-disabled.png" title="Screenshot of the main MobiFlight window input tab with a purple exclamation mark in the Status column of the COM1 standby - kHz row." >}}
 
 {{% /steps %}}

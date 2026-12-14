@@ -38,7 +38,7 @@ Common apps causing this issue include:
 
 Close any of these applications that may be running. A PC reboot may be necessary to ensure the conflicting applications are fully closed. Then, try flashing the board again.
 
-If it still fails, try moving the board to a different COM port, or uninstall it using Windows Device Manager then plug it in again.
+If it still fails, try connecting the board to a different USB port, or uninstall it using Windows Device Manager then plug it in again.
 
 ### Try flashing with all connected hats and devices removed
 

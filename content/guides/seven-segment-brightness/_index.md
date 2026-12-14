@@ -36,7 +36,7 @@ On the **Modify** tab for the output created in the previous step, add a [**Tran
 {{< screenshot image="display-brightness-modify.png" title="Screenshot of an output configuration with the Modify tab selected and a transform modifier added." >}}
 
 > [!TIP]
-> 7-segment displays support 1--15 for brightness values. Adjust the brightness of the display when on by changing `5` to the desired brightness level. See the [following section](/guides/seven-segment-brightness/#adjusting-the-brightness-display-based-on-the-panel-brightness) to use a dynamic brightness level.
+> 7-segment displays support 0--15 for brightness values. Adjust the brightness of the display when on by changing `5` to the desired brightness level. See the [following section](/guides/seven-segment-brightness/#adjusting-the-brightness-display-based-on-the-panel-brightness) to use a dynamic brightness level.
 
 ### Use the avionics power output to control the display brightness
 
@@ -90,7 +90,7 @@ To adjust the range, on the **Modify** tab for the **Display brightness** config
 
 When the aircraft is cold and dark, the brightness sim variable may still report the actual position of the knob instead of `0`.
 
-To address this, on the **Modify** tab for the **Display brightness** configuration, add a **Transform** modifier to multiply the brightness by the avionics power value config reference using the formula **$#**. This ensures the output brightness will be `0` when the avionics power reports `0`.
+To address this, on the **Modify** tab for the **Display brightness** configuration, add a **Transform** modifier to multiply the brightness by the avionics power value config reference using the formula `$*#`. This ensures the output brightness will be `0` when the avionics power reports `0`.
 
 {{< screenshot image="modify-transformation.png" title="Screenshot of an output configuration with a Transform modifier added to the Modify tab." >}}
 

@@ -24,7 +24,7 @@ active rules. To add additional preconditions, right-click in the precondition l
 
 Every precondition has settings that define when the configuration should be active. To edit the settings, click on the precondition in the list, then use the **Precondition type** section to define the condition rules.
 
-{{< screenshot image="mhz-precondition.png" title="Screenshot of the precondition tab with the COM1 KHz mode variable selected and the precondition set to = 0." >}}
+{{< screenshot image="mhz-precondition.png" title="Screenshot of the precondition tab with the COM1 kHz mode variable selected and the precondition set to = 0." >}}
 
 **MobiFlight Variable** is the most common type, and uses the value of a MobiFlight variable in the condition test. Select the variable from the dropdown, then define the logical operator and value to test against.
 

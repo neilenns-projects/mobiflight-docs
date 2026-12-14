@@ -170,7 +170,7 @@ The inputs and outputs are configured in MobiFlight by following the guides for 
 | Device description | Device name | Guide                                                                                 |
 | ------------------ | ----------- | ------------------------------------------------------------------------------------- |
 | Red button LED     | LED 1       | [Configuring LEDs](/devices/led/configuring-output/)                                  |
-| Red button         | Button 3    | [Configuring buttons](/devices/button-switch/configuring-button/)                     |
+| Red button         | Button 1    | [Configuring buttons](/devices/button-switch/configuring-button/)                     |
 | Toggle switch      | Button 3    | [Configuring two-position switches](/devices/button-switch/configuring-two-position/) |
 | Encoder            | Encoder 1   | [Configuring encoders](/devices/encoder/configuring-input/)                           |
 
