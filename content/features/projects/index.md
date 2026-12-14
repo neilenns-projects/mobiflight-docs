@@ -70,7 +70,7 @@ Give the project file a name in a meaningful location, such as a **MobiFlight Pr
 
 In MobiFlight, go to the **File** menu and select **Open...**.
 
-{{< screenshot image="file-menu.png" title="Screenshot of the MobiFlight main window with the File menu open and the Open...menu item highlighted." >}}
+{{< screenshot image="file-menu.png" title="Screenshot of the MobiFlight main window with the File menu open and the Open... menu item highlighted." >}}
 
 In the resulting file dialog, select the .mfproj file for the project you want to open and click **Open**.
 

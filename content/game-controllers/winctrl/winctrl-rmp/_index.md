@@ -21,7 +21,7 @@ The supported values for `Active Mode` and `Standby Mode` are:
 | ---- | ------------------------------------ | -------------- | -------------------------------------------- |
 | 0    | Blank display                        | not applicable | _blank_                                      |
 | 1    | VHF/HF COM, VOR, and ILS frequencies | MHz            | `118.005` -> `118.005`, `113.3` -> `113.300` |
-| 2    | ADF/NDB frequencies                  | KHz            | `347` -> `347.0`, `1750` -> `1750.0`         |
+| 2    | ADF/NDB frequencies                  | kHz            | `347` -> `347.0`, `1750` -> `1750.0`         |
 | 3    | Course (CRS)                         | degrees        | `240` -> `C-240`                             |
 | 4    | VHF3 DATA                            | not applicable | -> `dAtA`                                    |
 

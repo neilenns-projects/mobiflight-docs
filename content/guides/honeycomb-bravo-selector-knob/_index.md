@@ -35,7 +35,7 @@ The input config should look like this:
 
 ### Create input configurations for the other selector knob positions
 
-Repeat step 1 four more times, updating the name to and device to reflect the switch position (`VS`, `HDG`, etc.) and incrementing the value by one for each switch position. When you are done you should have five input configurations that set the `Selector` variable to the following values:
+Repeat step 1 four more times, updating the name and device to reflect the switch position (`VS`, `HDG`, etc.) and incrementing the value by one for each switch position. When you are done you should have five input configurations that set the `Selector` variable to the following values:
 
 | Input name     | Device     | Variable value |
 | -------------- | ---------- | -------------- |

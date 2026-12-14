@@ -32,13 +32,13 @@ Using **File Explorer**, select the downloaded zip file and click **Extract all*
 
 In the MobiFlight application, go to the **File** menu and select **Open...**.
 
-{{< screenshot image="file-menu.png" title="Screenshot of the MobiFlight main window with the File menu open and the Open...menu item highlighted." >}}
+{{< screenshot image="file-menu.png" title="Screenshot of the MobiFlight main window with the File menu open and the Open... menu item highlighted." >}}
 
 In the resulting file dialog, select the extracted **.mfproj** or **.mcc** file, then click **Open**.
 
 {{< screenshot image="file-dialog.png" title="Screenshot of the Windows file dialog with a downloaded .mfproj file and the Open button highlighted." >}}
 
-MobiFlight will open the project and automatically map connected WinCtrl controllers to the input and output configurations in the project file.
+MobiFlight will open the project and automatically map connected controllers to the input and output configurations in the project file.
 
 > [!TIP]
 > MobiFlight automatically maps devices to downloaded profiles. The "orphaned serials" dialog mentioned in older documentation is no longer used. If

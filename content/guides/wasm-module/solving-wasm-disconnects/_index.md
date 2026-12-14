@@ -76,7 +76,7 @@ If the device has dedicated configuration software, use it to set a dead zone an
 
 If no manufacturer software is available, use the Windows game controllers control panel to set a deadzone for the noisy axis:
 
-1. Search for and open **Setup USB game controllers** from the Windows start menu.
+1. Search for and open **Set up USB game controllers** from the Windows start menu.
 2. Double-click on the game controller causing the noisy inputs.
 3. Use the **Deadzones** tab to add a small deadzone at the center point of the range for the noisy inputs.
 4. Click **OK** to apply the settings.

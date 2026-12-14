@@ -47,7 +47,7 @@ MobiFlight supports string values for display on [LCDs](/devices/lcd/). A [trans
 
 ## Round or truncate values to adjust the decimal precision
 
-Simulator variables often have more digits after the decimal point than required for display. For example, the barometer value has four values after the decimal point when only two are required.
+Simulator variables often have more digits after the decimal point than required for display. For example, the barometer value has four digits after the decimal point when only two are required.
 
 The `Round()` function can be used in a [transform](/features/modifiers/transform/) modifier on an output configuration to adjust the value for display:
 

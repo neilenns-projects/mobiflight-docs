@@ -25,7 +25,7 @@ Common apps causing this issue include:
 
 Close any of these applications that may be running. A PC reboot may be necessary to ensure the conflicting applications are fully closed. Then, try running MobiFlight again.
 
-If it still fails, try moving the board to a different COM port, or uninstall it using Windows Device Manager then plug it in again.
+If it still fails, try connecting the board to a different USB port, or uninstall it using Windows Device Manager then plug it in again.
 
 ### Try removing all connected hats and devices
 
@@ -33,11 +33,11 @@ Low-quality Arduino screw terminal hats may interfere with board detection. Inco
 
 ### Remove devices connected to pins D0 and D1
 
-The Arduino [Nano](/boards/recommended/arduino-nano/), [Mega 2560](/boards/supported/arduino-mega-2560/), [Mega 2560 Pro Mini](/boards/recommended/mega-2560-pro-mini/) and [Uno](/boards/supported/arduino-uno/) use pins **D0** and **D1** internally for communication with the desktop. Connecting devices to these pins can lead to connection issues. Try removing any devices connected to pins D0 and D1, then flash again.
+The Arduino [Nano](/boards/recommended/arduino-nano/), [Mega 2560](/boards/supported/arduino-mega-2560/), [Mega 2560 Pro Mini](/boards/recommended/mega-2560-pro-mini/) and [Uno](/boards/supported/arduino-uno/) use pins **D0** and **D1** internally for communication with the desktop. Connecting devices to these pins can lead to connection issues. Try removing any devices connected to pins D0 and D1, then run MobiFlight again.
 
 ### Collect logs for additional support
 
-If the previous steps do not resolve the flashing error, start a thread in the [#MobiFlight](https://discord.com/channels/608690978081210392/1028767888242376794) support channel in [Discord](https://mobiflight.com/discord). Include the following information:
+If the previous steps do not resolve the problem, start a thread in the [#MobiFlight](https://discord.com/channels/608690978081210392/1028767888242376794) support channel in [Discord](https://mobiflight.com/discord). Include the following information:
 
 - The type of board being flashed.
 - A photo of the specific board, with the chips near the USB connector clearly visible.
