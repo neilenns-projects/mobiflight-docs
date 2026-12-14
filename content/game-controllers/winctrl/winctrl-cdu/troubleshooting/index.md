@@ -12,7 +12,7 @@ To prevent MobiFlight from taking over the CDU, disable it by following the [dis
 
 ## Buttons and LEDs do not work
 
-Button and LED support is not automatic. For each plane, a MobiFlight profile needs to be loaded. Use a [pre-made profile](/game-controllers/winwing/premade-profiles/), or [create a custom profile](/game-controllers/winctrl/custom-profiles/).
+Button and LED support is not automatic. For each plane, a MobiFlight profile needs to be loaded. Use a [pre-made profile](/guides/using-community-profiles/), or [create a custom profile](/guides/finding-creating-profiles/).
 
 ## The font on the display is misaligned or display borders are wrong
 
