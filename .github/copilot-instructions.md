@@ -22,6 +22,7 @@ This is a documentation website for MobiFlight, written in [Hugo](https://gohugo
 - Device and board intro pages should always have an opening descriptive paragraph before a card with an image of the device or board.
 - Ohms use the `Ω` symbol.
 - Microfarads use the `µF` symbol (not `uF`).
+- Frequencies use the SI symbols `kHz` and `MHz` (not `KHz` or `Mhz`).
 - "Arduino Pro Micro" and "SparkFun Pro Micro" should always be called "Pro Micro".
 - "Arduino Mega 2560 Pro Mini" should always be called "Mega 2560 Pro Mini".
 - "WINWING" should be written as "WinCtrl".
