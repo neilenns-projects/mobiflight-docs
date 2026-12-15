@@ -32,9 +32,9 @@ Use the **Select Preset** dropdown to select the **MAGNETIC COMPASS** preset.
 
 ### Select the board and device type for the output
 
-On the **Display** tab, use the **Module** and **Use type of** dropdowns to select your connected board and the **Display Module** device type.
+On the **Display** tab, use the **Module** and **Use type of** dropdowns to select your connected board and the **Stepper** device type.
 
-{{< screenshot image="display-tab-output-selected.png" title="Screenshot of the display tab in the output dialog with a board and Display Module type selected." >}}
+{{< screenshot image="display-tab-output-selected.png" title="Screenshot of the display tab in the output dialog with a board and Stepper type selected." >}}
 
 ### Select the stepper motor to use for display
 

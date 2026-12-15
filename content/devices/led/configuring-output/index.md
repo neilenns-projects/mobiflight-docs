@@ -24,7 +24,7 @@ On the **Sim Variable** tab, use the **Filter Preset List** dropdowns to filter 
 
 {{< screenshot image="sim-variable-filtered-list.png" title="Screenshot of the sim variable tab in the output dialog filtered by Microsoft / Generic / Controls." >}}
 
-### Select the parking indicator preset
+### Select the parking brake indicator preset
 
 Use the **Select Preset** dropdown to select the **PARKING BRAKE INDICATOR** preset.
 

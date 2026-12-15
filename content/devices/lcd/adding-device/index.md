@@ -26,7 +26,7 @@ Use the **Display settings** to set the address for the display. Use the **Colum
 Provide a meaningful name for the display in the **Name** field. This name is shown in the output configuration screens when assigning the display to flight simulator outputs.
 
 > [!TIP]
-> Most displays have a default address of 0x27. To change the display address, solder resistors to the available A0--A2 pads on the driver board.
+> Most displays have a default address of 0x27. To change the display address, bridge one or more of the A0--A2 pads on the driver board with solder.
 
 {{< screenshot image="device-configuration.png" title="Screenshot of the settings for an LCD, with address 0x27, 16 columns, and two lines." >}}
 
