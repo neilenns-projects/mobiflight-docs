@@ -12,6 +12,7 @@ This is a documentation website for MobiFlight, written in [Hugo](https://gohugo
 - Reference board and device images using `{{% card %}}` shortcodes.
 - Reference UI elements that users should click or interact with in **bold**.
 - Links to other documentation pages should be absolute, not relative.
+- Links with an anchor (`#heading-id`) must match a heading on the target page. If you change a heading, change the links to its anchor too.
 - Headings are in sentence case.
 - Table headers are in sentence case.
 - Page descriptions are in sentence case and end in a period.
