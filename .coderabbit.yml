@@ -36,6 +36,7 @@ reviews:
           - Board and device images must be placed in card shortcodes instead of Markdown image.
           - Headings are in sentence case.
           - Links to other documentation pages on the site are absolute, not relative.
+          - Links with an anchor (#heading-id) must match a heading on the target page. If a heading changes, the links to its anchor must change too.
           - Table headers are in sentence case.
           - Ohms should use the Ω symbol.
           - Page descriptions are in sentence case and must end in a period.
