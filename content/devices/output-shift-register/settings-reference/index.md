@@ -14,7 +14,7 @@ weight: 40
 | Latch                | The board pin connected to the latch pin of the shift register. All digital and analog pins are supported.                                                           |
 | Clock                | The board pin connected to the clock pin of the shift register. All digital and analog pins are supported.                                                           |
 | Data                 | The board pin connected to the data pin of the shift register. All digital and analog pins are supported.                                                            |
-| # of 8 bit registers | The number of 8-bit groups connected in series to the board. Chips with eight inputs count as one group. Chips with 16 inputs count as two groups.                   |
+| # of 8 bit registers | The number of 8-bit groups connected in series to the board. Chips with eight outputs count as one group. Chips with 16 outputs count as two groups.                 |
 | Name                 | The name for the output shift register. Displayed in the output configuration dialog to identify the shift register when mapping a simulator variable to the output. |
 
 ## Output display configuration

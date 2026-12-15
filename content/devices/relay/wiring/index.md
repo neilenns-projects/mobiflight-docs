@@ -1,6 +1,6 @@
 ---
 title: Wiring
-description: How to wire other output devices with MobiFlight.
+description: How to wire relays with MobiFlight.
 images: [card-images/devices/relay.png]
 prev: /devices/relay/
 ---

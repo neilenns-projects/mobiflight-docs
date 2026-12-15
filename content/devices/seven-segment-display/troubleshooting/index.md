@@ -31,7 +31,7 @@ Boards with double rows of pins commonly lead to incorrect wire connections. Pay
 
 ## Try only one module at a time
 
-Daisy-chained MAX7219 introduce additional failure points to the setup. If some boards in the chain are working correctly, and others aren't, try simplifying by only connecting a single module. If that works, add additional modules one at a time, taking care to provide a dedicated +5V power input wire and high-quality connections for each additional module.
+Daisy-chained MAX7219 modules introduce additional failure points to the setup. If some boards in the chain are working correctly, and others aren't, try simplifying by only connecting a single module. If that works, add additional modules one at a time, taking care to provide a dedicated +5V power input wire and high-quality connections for each additional module.
 
 ## Verify the display modules are good
 

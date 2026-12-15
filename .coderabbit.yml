@@ -19,6 +19,8 @@ reviews:
           - Pinout diagrams are inserted using the pinout shortcode.
           - All lists items that are sentences have a period at the end.
           - Spelling and grammar is correct.
+          - Text copied from another page (for example, the configuring-output page of a different device) is updated for the new page: device type, part names, UI labels, settings, pin names and the page description.
+          - Numbers agree with the tables on the same page and with sibling pages: pins, voltages and value ranges.
           - Additional valid words are listed in the workspace settings file in the cSpell.words property.
           - Voltages that aren't whole numbers should be described with periods, e.g. 3.3V instead of 3V3.
           - All leaf pages should be in their own folder as a page bundle.
@@ -27,6 +29,7 @@ reviews:
           - "Arduino Pro Micro" and "SparkFun Pro Micro" should always be called "Pro Micro" instead.
           - "Arduino Mega 2560 Pro Mini" should always be called "Mega 2560 Pro Mini" instead.
           - References to click or select an item in the UI should have the UI item in bold.
+          - UI labels in bold are written exactly as in the UI, with the same capital letters, e.g. **X-Plane (all versions)**, not **X-Plane (All versions)**.
           - Screenshots must use the screenshot shortcode instead of Markdown image and must have a title that ends in a period.
           - Pinout diagrams must use the pinout shortcode instead of Markdown image.
           - Schematics must use the schematic shortcode instead of Markdown image.
@@ -39,6 +42,7 @@ reviews:
           - Page titles are in sentence case and do not end in a period.
           - uF should use the µ symbol (µF).
           - Frequencies use the SI symbols kHz and MHz, not KHz or Mhz.
+          - Chip part numbers and product model numbers use the manufacturer's spelling and spacing, e.g. MAX7219 (not MAX 7219), ATmega4809, IRF520, MPD218.
           - All files under the boards and devices folders should have images specified in the front matter.
           - "WINWING" should be "WinCtrl" instead.
           - "file" shouldn't be used to refer to MobiFlight configuration files. Instead, use "profile" or "project".
