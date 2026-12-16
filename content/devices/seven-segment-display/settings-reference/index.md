@@ -9,7 +9,7 @@ weight: 50
 
 {{< tabs >}}
 
-{{< tab name="MAX 7219 driver" >}}
+{{< tab name="MAX7219 driver" >}}
 
 {{< screenshot image="max7219-configuration.png" title="Screenshot of the Modules dialog with the MAX7219 7-segment display configuration showing." >}}
 
@@ -30,7 +30,7 @@ weight: 50
 
 | Setting          | Description                                                                                                                       |
 | ---------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| DIN              | The board pin connected to the DIN pin of the display. All digital and analog pins are supported.                                 |
+| DIN              | The board pin connected to the DIO pin of the display. All digital and analog pins are supported.                                 |
 | CLK              | The board pin connected to the CLK pin of the display. All digital and analog pins are supported.                                 |
 | Global intensity | The default brightness for the display.                                                                                           |
 | Name             | The name for the display. Displayed in the output configuration dialog to identify the display when mapping the simulator output. |
@@ -46,7 +46,7 @@ weight: 50
 
 {{< tabs >}}
 
-{{< tab name="MAX 7219 driver" >}}
+{{< tab name="MAX7219 driver" >}}
 
 {{< screenshot image="max7219-output-configuration.png" title="Screenshot of the Display tab with the Display Module type set to MAX7219 and configured to use display digits 1--6 with a decimal point at position 3." >}}
 

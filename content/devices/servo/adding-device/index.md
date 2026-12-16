@@ -7,7 +7,7 @@ weight: 20
 
 > [!IMPORTANT]
 > Adding a servo to an [Arduino Uno](/boards/supported/arduino-uno/) or [Arduino Nano](/boards/recommended/arduino-nano/)
-> disables the PWM capability of pin D9 and D10.
+> disables the PWM capability of pins D9 and D10.
 
 {{% steps %}}
 
@@ -19,7 +19,7 @@ Click on the **Extras** menu and select **Controller Management** to open the Co
 
 ### Add the servo
 
-Click on the board the device is connected, then select **Servo** from the **Add device** menu.
+Click on the board the device is connected to, then select **Servo** from the **Add device** menu.
 
 {{< screenshot image="add-device-menu.png" title="Screenshot of the menu open with the Servo item highlighted." >}}
 

@@ -25,7 +25,7 @@ Use the **Latch**, **Clock**, and **Data** dropdowns to specify the board pins u
 
 {{< tabs >}}
 
-{{< tab name="74HC595 DIP-8" >}}
+{{< tab name="74HC595 DIP-16" >}}
 
 | MobiFlight setting | Pin name | Pin number |
 | ------------------ | -------- | ---------- |
@@ -35,7 +35,7 @@ Use the **Latch**, **Clock**, and **Data** dropdowns to specify the board pins u
 
 {{< /tab >}}
 
-{{< tab name="DM13A DIP-16" >}}
+{{< tab name="DM13A DIP-24" >}}
 
 | MobiFlight setting | Pin name | Pin number |
 | ------------------ | -------- | ---------- |
@@ -45,7 +45,7 @@ Use the **Latch**, **Clock**, and **Data** dropdowns to specify the board pins u
 
 {{< /tab >}}
 
-{{< tab name="TLC5917 DIP-8" >}}
+{{< tab name="TLC5917 DIP-16" >}}
 
 | MobiFlight setting | Pin name | Pin number |
 | ------------------ | -------- | ---------- |

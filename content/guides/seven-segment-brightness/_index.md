@@ -36,7 +36,7 @@ On the **Modify** tab for the output created in the previous step, add a [**Tran
 {{< screenshot image="display-brightness-modify.png" title="Screenshot of an output configuration with the Modify tab selected and a transform modifier added." >}}
 
 > [!TIP]
-> 7-segment displays support 0--15 for brightness values. Adjust the brightness of the display when on by changing `5` to the desired brightness level. See the [following section](/guides/seven-segment-brightness/#adjusting-the-brightness-display-based-on-the-panel-brightness) to use a dynamic brightness level.
+> 7-segment displays support 0--15 for brightness values. Adjust the brightness of the display when on by changing `5` to the desired brightness level. See the [following section](/guides/seven-segment-brightness/#adjusting-the-display-brightness-based-on-the-avionics-brightness) to use a dynamic brightness level.
 
 ### Use the avionics power output to control the display brightness
 
@@ -46,7 +46,7 @@ On the **Display** tab for the 7-segment display output configuration, set the *
 
 {{% /steps %}}
 
-## Adjusting the brightness display based on the avionics brightness
+## Adjusting the display brightness based on the avionics brightness
 
 The following steps demonstrate how to use an airplane's avionics power state and avionics brightness value in a Cessna 172 (G1000) to control the brightness of a MAX7219 display with Microsoft Flight Simulator 2020 and Microsoft Flight Simulator 2024.
 

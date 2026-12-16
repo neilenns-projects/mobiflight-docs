@@ -26,7 +26,7 @@ The 10kΩ resistors are required on every input pin, even if you aren't attachin
 {{< /tab >}}
 
 {{< tab name="Four 74HC165 DIP-16 in series" >}}
-MobiFlight supports up to four 74HC165 chips connected in series. When wiring the chips it is important to wire them with the right most chip in the series one connected to the board's data input line. The clock and latch pins are shared across all chips.
+MobiFlight supports up to four 74HC165 chips connected in series. When wiring the chips it is important to wire them with the rightmost chip (chip one in the series) connected to the board's data input line. The clock and latch pins are shared across all chips.
 
 {{< schematic image="multiple-chips.svg" download="multiple-chips.pdf" title="Schematic for wiring four 74HC165 chips in series." >}}
 
