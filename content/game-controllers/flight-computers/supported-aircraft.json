@@ -13,7 +13,7 @@
     {
       "platform": "MSFS",
       "aircraft": "FlyByWire A32NX",
-      "comment": "[Requires additional configuration](/game-controllers/winctrl/winctrl-cdu/detailed-aircraft-information/)"
+      "comment": "[Requires additional configuration](/game-controllers/flight-computers/detailed-aircraft-information/)"
     },
     {
       "platform": "MSFS",
@@ -23,7 +23,7 @@
     {
       "platform": "MSFS",
       "aircraft": "Headwind A339x",
-      "comment": "[Requires additional configuration](/game-controllers/winctrl/winctrl-cdu/detailed-aircraft-information/)"
+      "comment": "[Requires additional configuration](/game-controllers/flight-computers/detailed-aircraft-information/)"
     },
     {
       "platform": "MSFS",
@@ -48,12 +48,12 @@
     {
       "platform": "MSFS",
       "aircraft": "PMDG 737",
-      "comment": "[Requires additional configuration](/game-controllers/winctrl/winctrl-cdu/detailed-aircraft-information/)"
+      "comment": "[Requires additional configuration](/game-controllers/flight-computers/detailed-aircraft-information/)"
     },
     {
       "platform": "MSFS",
       "aircraft": "PMDG 777",
-      "comment": "[Requires additional configuration](/game-controllers/winctrl/winctrl-cdu/detailed-aircraft-information/)"
+      "comment": "[Requires additional configuration](/game-controllers/flight-computers/detailed-aircraft-information/)"
     },
     {
       "platform": "MSFS",

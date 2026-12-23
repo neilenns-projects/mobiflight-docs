@@ -4,6 +4,7 @@ description: Developer instructions for contributing Python scripts to interface
 aliases:
   - /joysticks/winwing/winwing-cdu/dev-instructions/
   - /game-controllers/winwing/winwing-cdu/dev-instructions/
+  - /game-controllers/winctrl/winctrl-cdu/dev-instructions/
 weight: 70
 ---
 
