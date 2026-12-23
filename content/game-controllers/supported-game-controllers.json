@@ -34,13 +34,15 @@
       "name": "MOZA MA3F",
       "supportsinputs": true,
       "supportsoutputs": true,
-      "url": "https://mozaracing.com/pages/ma3f-airbus-sidestick?ref=MOBIFLIGHT"
+      "url": "https://mozaracing.com/pages/ma3f-airbus-sidestick?ref=MOBIFLIGHT",
+      "notes": "Display works with [supported aircraft](/game-controllers/winctrl/winctrl-cdu/)"
     },
     {
       "name": "MOZA MB7F",
       "supportsinputs": true,
       "supportsoutputs": true,
-      "url": "https://www.mozaracing.com/products/mb7f-fcd?ref=MOBIFLIGHT"
+      "url": "https://www.mozaracing.com/products/mb7f-fcd?ref=MOBIFLIGHT",
+      "notes": "Display works with [supported aircraft](/game-controllers/winctrl/winctrl-cdu/)"
     },
     {
       "name": "MOZA MGX1000",
@@ -101,7 +103,8 @@
     {
       "name": "WinCtrl MCDU",
       "supportsinputs": true,
-      "supportsoutputs": true
+      "supportsoutputs": true,
+      "notes": "Display works with [supported aircraft](/game-controllers/winctrl/winctrl-cdu/)"
     },
     {
       "name": "WinCtrl NWS",
@@ -136,7 +139,8 @@
     {
       "name": "WinCtrl RMP",
       "supportsinputs": true,
-      "supportsoutputs": true
+      "supportsoutputs": true,
+      "notes": "Displays and LEDs are controlled using [specific output devices](/game-controllers/winctrl/winctrl-rmp/)"
     },
     {
       "name": "WinCtrl TCAS",
