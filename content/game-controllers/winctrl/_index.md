@@ -24,7 +24,7 @@ WinCtrl devices are automatically shown in the [input](/game-controllers/configu
 
 ## Troubleshooting
 
-If the WinCtrl device does not appear in the **Peripherals** tab of the **Settings** dialog, make sure the joystick has the latest firmware installed, and that the SIMAPP PRO application isn't running. Also, try restarting MobiFlight: devices plugged in after MobiFlight is launched are not automatically detected.
+If the WinCtrl device does not appear in the **Peripherals** tab of the **Settings** dialog, make sure the joystick has the latest firmware installed, and that the SimAppPro application isn't running. Also, try restarting MobiFlight: devices plugged in after MobiFlight is launched are not automatically detected.
 
 > [!TIP]
 > To confirm WinCtrl devices are seen by MobiFlight, use the **Peripherals** tab of the **Settings** dialog.
