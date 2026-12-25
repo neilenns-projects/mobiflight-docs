@@ -74,7 +74,7 @@ Finally, select the **Set** tab to display the code.
 
 ### Extract the relevant event
 
-The code often includes more components than required to trigger the event. In most situations, the goal is to identify a `Kvar` that corresponds to the desired event. For the parking brake, the code is:
+The code often includes more components than required to trigger the event. In most situations, the goal is to find the key event (`K:`) that does the action. For the parking brake, the code is:
 
 ```RPN
 p0 0 max 1 min (>K:PARKING_BRAKE_SET)
@@ -85,13 +85,13 @@ p0 0 max 1 min (>K:PARKING_BRAKE_SET)
 }
 ```
 
-For the case of the parking brake, `(>K:PARKING_BRAKE_SET)` is the important piece to use in MobiFlight. Most toggle switches use a value of `0` for off and `1` for on.
+For the parking brake, the important part is the first line. `p0` is the value that the input event gets, and `0 max 1 min` keeps it in the range 0--1. `(>K:PARKING_BRAKE_SET)` then sends the value to the `PARKING_BRAKE_SET` key event: `1` sets the parking brake and `0` releases it. Most toggle switches use a value of `0` for off and `1` for on.
 
 ### Using the event in MobiFlight
 
-In MobiFlight, create a new input configuration and select the appropriate switch as the device. Set the **Action Type** for **On Press** to **Microsoft Flight Simulator (All Versions)**
+In MobiFlight, create a new input configuration and select the appropriate switch as the device. Set the **Action Type** for **On Press** to **Microsoft Flight Simulator (All Versions)**.
 
-The event needs to be converted to [RPN](https://docs.flightsimulator.com/html/Additional_Information/Reverse_Polish_Notation.htm) format for use as a custom preset. For the **On Press** event, where the input event gets set to `1`, use the following code in the **Customize preset** section:
+The code from the behaviors dialog is already in [RPN](https://docs.flightsimulator.com/html/Additional_Information/Reverse_Polish_Notation.htm) format. To use it as a custom preset, keep only the key event and replace `p0 0 max 1 min` with the value to send. For the **On Press** event, where the parking brake gets set, use the following code in the **Customize preset** section:
 
 ```RPN
 1 (>K:PARKING_BRAKE_SET)
@@ -99,13 +99,15 @@ The event needs to be converted to [RPN](https://docs.flightsimulator.com/html/A
 
 {{< screenshot image="input-config-on-press.png" title="Screenshot of a MobiFlight input configuration with the code for applying the parking brake." >}}
 
-For the **On Release** event, use the following code in the **Customize preset** section:
+For the **On Release** event, where the parking brake gets released, use the following code in the **Customize preset** section:
 
 ```RPN
 0 (>K:PARKING_BRAKE_SET)
 ```
 
 {{< screenshot image="input-config-on-release.png" title="Screenshot of a MobiFlight input configuration with the code for releasing the parking brake." >}}
+
+This pattern applies to most key events that take a value: put the value in front of the `(>K:...)` part.
 
 ### Close the dialog and try it out
 
