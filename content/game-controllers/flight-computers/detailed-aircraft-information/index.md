@@ -4,10 +4,27 @@ description: Additional information regarding setup, restrictions and specialtie
 aliases:
   - /joysticks/winwing/winwing-cdu/detailed-aircraft-information/
   - /game-controllers/winwing/winwing-cdu/detailed-aircraft-information/
+  - /game-controllers/winctrl/winctrl-cdu/detailed-aircraft-information/
 weight: 50
 ---
 
-Certain aircraft require additional steps for the WinCtrl CDU display to work properly. See the section below for the necessary steps for each aircraft.
+Certain aircraft require additional steps for the flight computer display to work properly. See the section below for the necessary steps for each aircraft.
+
+{{% details title="Bluebird 757" closed="true" %}}
+
+The BlueBird 757 requires enabling external CDU support in settings. In the EFB, under **Settings** select **General** then switch the **Mobiflight CDU** setting to on.
+
+{{< screenshot image="bluebird-757-efb.png" title="Screenshot of the EFB with the Mobiflight CDU setting highlighted and set to **on**." >}}
+
+{{% /details %}}
+
+{{% details title="iniBuilds A300" closed="true" %}}
+
+The iniBuilds A300 requires enabling external CDU support in settings. In the EFB, under **Settings** switch the **MCDU Export** setting to **Enabled**.
+
+{{< screenshot image="ini-a300-efb.png" title="Screenshot of the EFB with the MCDU Export setting highlighted and set to Enabled." >}}
+
+{{% /details %}}
 
 {{% details title="FlyByWire A32NX and Headwind A339x" closed="true" %}}
 

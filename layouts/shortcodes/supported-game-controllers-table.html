@@ -12,6 +12,7 @@
         <th style="text-align: center">
           <a href="configuring-output/">Supports outputs</a>
         </th>
+        <th style="text-align: center">Notes</th>
       </tr>
     </thead>
     <tbody>
@@ -29,6 +30,11 @@
           </td>
           <td style="text-align: center">
             {{- if .supportsoutputs -}}✅{{- end -}}
+          </td>
+          <td>
+            {{- if .notes }}
+              {{ .notes | markdownify }}
+            {{- end -}}
           </td>
         </tr>
       {{- end }}

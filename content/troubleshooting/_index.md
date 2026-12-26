@@ -27,7 +27,7 @@ cascade:
 ## Game controllers
 
 {{< cards >}}
-{{< card link="/game-controllers/winctrl/winctrl-cdu/troubleshooting/" title="WinCtrl CDU" icon="information" >}}
+{{< card link="/game-controllers/flight-computers/troubleshooting/" title="Flight computers" icon="information" >}}
 {{< /cards >}}
 
 ## MobiFlight
