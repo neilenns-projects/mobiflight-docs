@@ -38,7 +38,7 @@
     {
       "platform": "MSFS",
       "aircraft": "iniBuilds A300",
-      "comment": ""
+      "comment": "[Requires additional configuration](/game-controllers/flight-computers/detailed-aircraft-information/)"
     },
     {
       "platform": "MSFS",
@@ -199,7 +199,7 @@
     {
       "platform": "MSFS",
       "aircraft": "BlueBird 757",
-      "comment": ""
+      "comment": "[Requires additional configuration](/game-controllers/flight-computers/detailed-aircraft-information/)"
     }
   ]
 }
